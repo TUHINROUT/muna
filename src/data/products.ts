@@ -1,0 +1,13 @@
+export type Product = { id: string; title: string; category: string; industry: string; desc: string; type: string; accent: string; icon: string; href: string };
+export const products: Product[] = [
+  { id: "p1", title: "Hotel PMS", category: "Hospitality", industry: "Hotels", desc: "Reservations, front desk, housekeeping, billing and reports.", type: "Partner solution", accent: "#2563EB", icon: "bed", href: "/solutions/hotel-pms" },
+  { id: "p2", title: "Channel Manager", category: "Hospitality", industry: "Hotels", desc: "Real-time rates and availability sync across OTAs.", type: "Partner solution", accent: "#06B6D4", icon: "layers", href: "/solutions/channel-manager" },
+  { id: "p3", title: "Booking Engine", category: "Hospitality", industry: "Hotels", desc: "Direct bookings with payments and offers on your website.", type: "Partner solution", accent: "#8B5CF6", icon: "calendar", href: "/solutions/booking-engine" },
+  { id: "p4", title: "Restaurant POS", category: "Food Service", industry: "Restaurants", desc: "Billing, KOT, inventory and sales reports.", type: "Where supported", accent: "#F97316", icon: "utensils", href: "/solutions/restaurant-pos" },
+  { id: "p5", title: "Business Website", category: "Websites", industry: "All", desc: "Corporate, hotel, clinic, school or travel websites with CMS.", type: "MUBNEXA service", accent: "#2563EB", icon: "code", href: "/services/enterprise-it-software" },
+  { id: "p6", title: "Custom Web Application", category: "Software", industry: "All", desc: "Portals, dashboards and workflow automation.", type: "MUBNEXA service", accent: "#22C55E", icon: "cloud", href: "/services/custom-saas-cloud" },
+  { id: "p7", title: "Travel Package Website", category: "Websites", industry: "Travel", desc: "Package catalogue, itineraries and enquiry tracking.", type: "MUBNEXA service", accent: "#0EA5E9", icon: "plane", href: "/services/travel-tourism" },
+  { id: "p8", title: "School & Institute Portal", category: "Software", industry: "Education", desc: "Admissions, notices and parent information.", type: "MUBNEXA service", accent: "#8B5CF6", icon: "graduation", href: "/industries/schools-universities" },
+  { id: "p9", title: "CRM & Lead Management", category: "Software", industry: "All", desc: "Track enquiries, follow-ups and customer lifecycle.", type: "Integration", accent: "#D946EF", icon: "users", href: "/contact" },
+  { id: "p10", title: "Corporate Merchandise", category: "Merchandise", industry: "All", desc: "Custom T-shirts, mugs and branded gifts in bulk.", type: "MUBNEXA service", accent: "#F97316", icon: "gift", href: "/services/corporate-items" },
+];
